@@ -4,3 +4,7 @@
 *.env.*
 APP/frontend/node_modules/.cache/default-development/4.pack
 APP/frontend/node_modules/.cache/default-development/0.pack
+-e 
+# Environment files
+*.env
+*.env.*
