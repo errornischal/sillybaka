@@ -159,8 +159,6 @@ class InsuranceAPITester:
             "plan": "Life Insurance",
             "term": 20,
             "paying_term": 15,
-            "dob": "1985-05-15",
-            "doc": "2024-01-01",
             "mobile_no": "9876543210",
             "agent_name": "Test Agent",
             "nominee": "Jane Doe",
