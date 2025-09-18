@@ -1,6 +1,6 @@
 from datetime import datetime, date, timedelta
 from typing import List, Dict, Any
-from .models import Policy, PaymentMode, PolicyStatus
+from models import Policy, PaymentMode, PolicyStatus
 import json
 
 def calculate_due_date(doc: date, payment_mode: PaymentMode) -> date:
