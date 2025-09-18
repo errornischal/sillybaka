@@ -10,12 +10,12 @@ from typing import List, Optional, Dict, Any
 from datetime import datetime, timedelta, date
 import json
 
-from .models import *
-from .auth import (
+from models import *
+from auth import (
     authenticate_user, create_access_token, get_current_user_dependency,
     get_password_hash, ACCESS_TOKEN_EXPIRE_MINUTES
 )
-from .utils import (
+from utils import (
     calculate_due_date, calculate_maturity_date, calculate_loan_interest,
     calculate_available_loan, get_policy_status, create_backup_data,
     parse_backup_data, get_dashboard_insights
