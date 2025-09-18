@@ -75,13 +75,22 @@ class InsuranceAPITester:
         """Test user registration endpoint"""
         print("\n=== Testing User Registration ===")
         
+        # Test with a unique email to avoid conflicts
+        unique_email = f"test{datetime.now().strftime('%Y%m%d%H%M%S')}@example.com"
+        test_user = {
+            "name": "Test User New",
+            "email": unique_email,
+            "password": "password123",
+            "role": "agent"
+        }
+        
         # Test successful registration
-        response = self.make_request("POST", "/auth/register", TEST_USER)
+        response = self.make_request("POST", "/auth/register", test_user)
         
         if response and response.status_code == 200:
             try:
                 user_data = response.json()
-                if user_data.get("email") == TEST_USER["email"]:
+                if user_data.get("email") == unique_email:
                     self.log_result("User Registration", True, "User registered successfully")
                 else:
                     self.log_result("User Registration", False, "Invalid user data returned", str(user_data))
